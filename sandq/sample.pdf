@@ -1,0 +1,1 @@
+This is a sample document for testing the PDF summarizer and quiz generator. It contains some text that will be extracted and processed. The purpose of this document is to simulate a real PDF file for the agent. We expect the summarizer to extract this text and the quiz generator to attempt to create questions based on it. This is the first sentence. This is the second sentence.
